@@ -1,6 +1,6 @@
 cask "aris" do
-  version "1.3.2"
-  sha256 "2371ab6be2e54f6f67ab20e5420461a30262f17f36e25e9efe43f2fd7f88384d"
+  version "1.3.3"
+  sha256 "8cd20c9cf8fdc29471e1c72edcb9be61152506d2752e7930d75c635c66a5c20f"
 
   url "https://github.com/LumenJSN/Aris/releases/download/v#{version}/Aris-#{version}.dmg"
   name "Aris"
@@ -13,7 +13,6 @@ cask "aris" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "Aris.app"
