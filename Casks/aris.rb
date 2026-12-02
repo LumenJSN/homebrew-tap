@@ -1,6 +1,6 @@
 cask "aris" do
-  version "1.3.3"
-  sha256 "8cd20c9cf8fdc29471e1c72edcb9be61152506d2752e7930d75c635c66a5c20f"
+  version "1.3.4"
+  sha256 "706ca9d61b8462f6c74463ed865407f2635e877c3f366a3c78e3316aa2442a4a"
 
   url "https://github.com/LumenJSN/Aris/releases/download/v#{version}/Aris-#{version}.dmg"
   name "Aris"
